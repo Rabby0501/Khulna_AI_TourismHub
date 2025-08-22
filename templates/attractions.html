@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="container">
+    <h1>Top Attractions in Khulna</h1>
+    
+    <div class="row mt-4">
+        <div class="col-md-6">
+            <div class="card mb-4">
+                <img src="{% static 'images/sundarbans.jpg' %}"  
+                     class="card-img-top" 
+                     alt="Sundarbans">
+                <div class="card-body">
+                    <h2>Sundarbans Mangrove Forest</h2>
+                    <p>The largest mangrove forest in the world and UNESCO World Heritage Site. Home to the Royal Bengal Tiger.</p>
+                    <ul>
+                        <li>Boat safaris through narrow canals</li>
+                        <li>Wildlife spotting: tigers, deer, crocodiles</li>
+                        <li>Karomjol Wildlife Sanctuary</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6">
+            <div class="card mb-4">
+                <img src="{% static 'images/sixty_dome.jpg' 'images/image01.jpg' 'images/image01.jpg' %}"
+                     class="card-img-top" 
+                     alt="Sixty Dome Mosque">
+                <div class="card-body">
+                    <h2>Sixty Dome Mosque</h2>
+                    <p>15th-century mosque in Bagerhat, a UNESCO World Heritage Site.</p>
+                    <ul>
+                        <li>Historic Islamic architecture</li>
+                        <li>Khan Jahan Ali Tomb complex</li>
+                        <li>Ancient freshwater tank</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="row mt-4">
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                 <img src="{% static 'images/rupsha_bridge.jpg' %}" 
+                     class="card-img-top" 
+                     alt="Rupsha Bridge">
+                <div class="card-body">
+                    <h3>Rupsha Bridge</h3>
+                    <p>Iconic cable-stayed bridge over Rupsha River offering stunning sunset views.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="{% static 'images/botanical_garden.jpg' %}"  
+                     class="card-img-top" 
+                     alt="Botanical Garden">
+                <div class="card-body">
+                    <h3>KU Botanical Garden</h3>
+                    <p>Khulna University botanical garden with diverse plant species and peaceful walking trails.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4 mb-4">
+            <div class="card h-100">
+                <img src="{% static 'images/shipyard.jpg' %}" 
+                     class="card-img-top" 
+                     alt="Shipyard">
+                <div class="card-body">
+                    <h3>Khulna Shipyard</h3>
+                    <p>One of the largest shipbuilding facilities in Bangladesh offering guided tours.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

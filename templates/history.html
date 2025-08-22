@@ -1,0 +1,95 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="container">
+    <h1 class="text-center mb-5">History of Khulna</h1>
+    
+    <div class="row">
+        <div class="col-md-8">
+            <div class="card mb-4">
+                <div class="card-body">
+                    <h3>Ancient Origins</h3>
+                    <p>Khulna has a rich history dating back to ancient times. The region was part of the Vanga or Samatata kingdom in ancient Bengal. Archaeological discoveries suggest human habitation in this region for over two millennia.</p>
+                    
+                    <h3 class="mt-4">Mughal Period</h3>
+                    <p>During the Mughal era, Khulna gained prominence as a river port. The famous Sixty Dome Mosque in Bagerhat was built during this period by Khan Jahan Ali, a revered Muslim saint and ruler.</p>
+                    
+                    <h3 class="mt-4">British Colonial Era</h3>
+                    <p>Under British rule, Khulna became a district in 1882. The region developed as an important center for the jute trade and shipbuilding industry. The Khulna Shipyard was established during this period.</p>
+                    
+                    <h3 class="mt-4">Post-Independence</h3>
+                    <p>After the partition of India in 1947, Khulna became part of East Pakistan. Following the Bangladesh Liberation War in 1971, Khulna emerged as an important industrial and port city in independent Bangladesh.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <div class="card mb-4">
+                <div class="card-header bg-success text-white">
+                    <h4 class="mb-0">Historical Timeline</h4>
+                </div>
+                <ul class="list-group list-group-flush">
+                    <li class="list-group-item">
+                        <strong>15th Century</strong> - Khan Jahan Ali establishes Bagerhat
+                    </li>
+                    <li class="list-group-item">
+                        <strong>1882</strong> - Khulna established as a district
+                    </li>
+                    <li class="list-group-item">
+                        <strong>1954</strong> - Khulna declared a municipal town
+                    </li>
+                    <li class="list-group-item">
+                        <strong>1984</strong> - Khulna becomes a city corporation
+                    </li>
+                    <li class="list-group-item">
+                        <strong>1997</strong> - Sundarbans declared a UNESCO World Heritage Site
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <img src="{% static 'images/khulna_historical.png' %}" class="card-img-top" alt="Historical Khulna">
+                <div class="card-body">
+                    <h5>Khulna in the 1920s</h5>
+                    <p class="card-text">A rare photograph showing the river port area during British colonial rule.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="historical-figures mt-5">
+        <h2 class="text-center mb-4">Key Figures in Khulna's History</h2>
+        <div class="row">
+            <div class="col-md-3 mb-4">
+                <div class="text-center">
+                    <img src="{% static 'images/khan_jahan_ali.jpg' %}" class="rounded-circle mb-3" alt="Khan Jahan Ali" style="width: 150px; height: 150px; object-fit: cover;">
+                    <h5>Khan Jahan Ali</h5>
+                    <p class="text-muted">15th Century Sufi Saint</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="text-center">
+                    <img src="{% static 'images/bangabandhu.jpg' %}" class="rounded-circle mb-3" alt="Bangabandhu Sheikh Mujibur Rahman" style="width: 150px; height: 150px; object-fit: cover;">
+                    <h5>Sheikh Mujibur Rahman</h5>
+                    <p class="text-muted">Father of the Nation</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="text-center">
+                    <img src="{% static 'images/Abdus_Sabur_Khan.jpg' %}" class="rounded-circle mb-3" alt="Shyama Prasad Mukherjee" style="width: 150px; height: 150px; object-fit: cover;">
+                    <h5>Khan A Sabur</h5>
+                    <p class="text-muted"> Politician</p>
+                </div>
+            </div>
+            <div class="col-md-3 mb-4">
+                <div class="text-center">
+                    <img src="{% static 'images/rabindranath.jpg' %}" class="rounded-circle mb-3" alt="Rabindranath Tagore" style="width: 150px; height: 150px; object-fit: cover;">
+                    <h5>Rabindranath Tagore</h5>
+                    <p class="text-muted">Nobel Laureate Poet</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

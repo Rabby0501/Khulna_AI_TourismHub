@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% load static %} 
+
+{% block content %}
+<div class="hero-section text-center py-5 bg-light">
+    <h1>Welcome to Khulna, Bangladesh</h1>
+    <p class="lead">Gateway to the Sundarbans and Land of Rich Heritage</p>
+    <img src="{% static 'images/Royal-Bengal-Tiger.jpg' %}"  
+         class="img-fluid rounded my-4" 
+         alt="Rupsha Bridge at Sunset">
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <img src="{% static 'images/sundarbans.jpg' %}"
+                 class="card-img-top" 
+                 alt="Sundarbans Mangrove Forest">
+            <div class="card-body">
+                <h5 class="card-title">Explore Sundarbans</h5>
+                <p class="card-text">World's largest mangrove forest and home to the Royal Bengal Tiger</p>
+                <a href="/attractions#sundarbans" class="btn btn-outline-success">Discover</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <img src="{% static 'images/sixty_dome.jpg' %}" 
+                 class="card-img-top" 
+                 alt="Sixty Dome Mosque">
+            <div class="card-body">
+                <h5 class="card-title">Historic Bagerhat</h5>
+                <p class="card-text">UNESCO World Heritage Site with 15th-century Islamic architecture</p>
+                <a href="/attractions#bagerhat" class="btn btn-outline-success">Explore</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+             <img src="{% static 'images/bhapa_pitha.jpg' %}" 
+                 class="card-img-top" 
+                 alt="Bhapa Pitha">
+            <div class="card-body">
+                <h5 class="card-title">Local Cuisine</h5>
+                <p class="card-text">Taste authentic Khulna flavors like Bhapa Pitha and Koi Mach</p>
+                <a href="/culture#cuisine" class="btn btn-outline-success">Taste</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-6 mb-4">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5>Plan Your Trip</h5>
+            </div>
+            <div class="card-body">
+                <p>Generate a personalized itinerary for your Khulna adventure</p>
+                <a href="/itinerary" class="btn btn-success">Create Itinerary</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6 mb-4">
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5>Identify Wildlife</h5>
+            </div>
+            <div class="card-body">
+                <p>Upload photos to identify Sundarbans animals and learn about them</p>
+                <a href="/wildlife" class="btn btn-success">Try Now</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

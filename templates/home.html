@@ -1,0 +1,324 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero-section text-center text-white py-5" style="
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('{% static 'images/sundarbans_hero.jpg' %}');
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <h1 class="display-3 fw-bold mb-4">Discover the Magic of Khulna</h1>
+                <p class="lead mb-5">Gateway to the Sundarbans • Land of Rich Heritage • Culinary Paradise</p>
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="{% url 'signup' %}" class="btn btn-success btn-lg px-5 py-3 rounded-pill">
+                        <i class="bi bi-person-plus me-2"></i>Create Account
+                    </a>
+                    <a href="#features" class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill">
+                        Explore More
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section id="features" class="py-5 bg-light">
+    <div class="container py-5">
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-8 text-center">
+                <h2 class="display-5 fw-bold mb-3">Why Visit Khulna?</h2>
+                <p class="lead text-muted">Experience the unique blend of nature, history, and culture</p>
+            </div>
+        </div>
+        
+        <div class="row g-5">
+            <div class="col-md-4">
+                <div class="card border-0 shadow h-100">
+                    <div class="card-header bg-success text-white text-center py-4">
+                        <i class="bi bi-tree display-4"></i>
+                        <h3 class="mt-3">Wildlife Adventure</h3>
+                    </div>
+                    <div class="card-body p-4">
+                        <p>Explore the majestic Sundarbans, home to the Royal Bengal Tiger and countless other species in the world's largest mangrove forest.</p>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i>Boat safaris through narrow canals</li>
+                            <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i>Wildlife spotting excursions</li>
+                            <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i>Bird watching paradise</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="card border-0 shadow h-100">
+                    <div class="card-header bg-success text-white text-center py-4">
+                        <i class="bi bi-building display-4"></i>
+                        <h3 class="mt-3">Historical Wonders</h3>
+                    </div>
+                    <div class="card-body p-4">
+                        <p>Discover the UNESCO World Heritage Site of Bagerhat with its 15th-century mosques and ancient Islamic architecture.</p>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i>Sixty Dome Mosque complex</li>
+                            <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i>Khan Jahan Ali Tomb</li>
+                            <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i>Ancient freshwater tanks</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="card border-0 shadow h-100">
+                    <div class="card-header bg-success text-white text-center py-4">
+                        <i class="bi bi-egg-fried display-4"></i>
+                        <h3 class="mt-3">Culinary Delights</h3>
+                    </div>
+                    <div class="card-body p-4">
+                        <p>Savor the unique flavors of Khulna's cuisine, featuring fresh seafood, traditional sweets, and the famous chui jhal chili.</p>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i>Koi Machher Jhal</li>
+                            <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i>Bhapa Pitha</li>
+                            <li class="mb-2"><i class="bi bi-check-circle text-success me-2"></i>Sundarbans wild honey</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 
+<section class="py-5">
+    <div class="container py-5">
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-8 text-center">
+                <h2 class="display-5 fw-bold mb-3">Explore Khulna</h2>
+                <p class="lead text-muted">Glimpses of what awaits you</p>
+            </div>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="gallery-item rounded overflow-hidden">
+                    <img src="{% static 'images/sundarbans_gallery1.jpg' %}" 
+                         class="img-fluid w-100" 
+                         alt="Sundarbans Mangrove Forest"
+                         style="height: 300px; object-fit: cover;">
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="gallery-item rounded overflow-hidden">
+                    <img src="{% static 'images/bagerhat_gallery.jpg' %}" 
+                         class="img-fluid w-100" 
+                         alt="Bagerhat Mosque"
+                         style="height: 300px; object-fit: cover;">
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="gallery-item rounded overflow-hidden">
+                    <img src="{% static 'images/khulna_food.jpg' %}" 
+                         class="img-fluid w-100" 
+                         alt="Khulna Cuisine"
+                         style="height: 300px; object-fit: cover;">
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="gallery-item rounded overflow-hidden">
+                    <img src="{% static 'images/rupsha_bridge_gallery.jpg' %}" 
+                         class="img-fluid w-100" 
+                         alt="Rupsha Bridge"
+                         style="height: 300px; object-fit: cover;">
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="gallery-item rounded overflow-hidden">
+                    <img src="{% static 'images/khulna_village.jpg' %}" 
+                         class="img-fluid w-100" 
+                         alt="Khulna Village Life"
+                         style="height: 300px; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+Image Gallery -->
+
+<!-- Testimonials 
+<section class="py-5 bg-success text-white">
+    <div class="container py-5">
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-8 text-center">
+                <h2 class="display-5 fw-bold mb-3">Traveler Experiences</h2>
+                <p class="lead">What visitors say about Khulna</p>
+            </div>
+        </div>
+        
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100">
+                    <div class="card-body p-4">
+                        <div class="d-flex align-items-center mb-4">
+                            <img src="{% static 'images/user1.jpg' %}" 
+                                 class="rounded-circle me-3" 
+                                 width="60" 
+                                 height="60" 
+                                 alt="Traveler">
+                            <div>
+                                <h5 class="mb-0">Ayesha Rahman</h5>
+                                <div class="text-warning">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="mb-0">"The Sundarbans tour was a life-changing experience. Seeing a Royal Bengal Tiger in its natural habitat was absolutely breathtaking!"</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100">
+                    <div class="card-body p-4">
+                        <div class="d-flex align-items-center mb-4">
+                            <img src="{% static 'images/user2.jpg' %}" 
+                                 class="rounded-circle me-3" 
+                                 width="60" 
+                                 height="60" 
+                                 alt="Traveler">
+                            <div>
+                                <h5 class="mb-0">Thomas Müller</h5>
+                                <div class="text-warning">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="mb-0">"The historical sites in Bagerhat are incredible. The Sixty Dome Mosque is a masterpiece of Islamic architecture."</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100">
+                    <div class="card-body p-4">
+                        <div class="d-flex align-items-center mb-4">
+                            <img src="{% static 'images/user3.jpg' %}" 
+                                 class="rounded-circle me-3" 
+                                 width="60" 
+                                 height="60" 
+                                 alt="Traveler">
+                            <div>
+                                <h5 class="mb-0">Priya Sharma</h5>
+                                <div class="text-warning">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="mb-0">"The food in Khulna is amazing! Koi Machher Jhal became my favorite dish. The flavors are unlike anything I've tasted before."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+Testimonials -->
+
+<!-- Call to Action -->
+<section class="py-5 bg-light">
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-8 text-center">
+                <h2 class="display-5 fw-bold mb-4">Ready for Your Khulna Adventure?</h2>
+                <p class="lead mb-5">Create your free account to start planning your trip today</p>
+                <a href="{% url 'signup' %}" class="btn btn-success btn-lg px-5 py-3 rounded-pill">
+                    <i class="bi bi-person-plus me-2"></i>Sign Up Now
+                </a>
+                <p class="mt-4">Already have an account? <a href="{% url 'login' %}" class="text-success fw-bold">Log in</a></p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Statistics -->
+<section class="py-5">
+    <div class="container py-5">
+        <div class="row text-center">
+            <div class="col-md-3">
+                <h3 class="display-4 fw-bold text-success">98%</h3>
+                <p class="lead">Visitor Satisfaction</p>
+            </div>
+            <div class="col-md-3">
+                <h3 class="display-4 fw-bold text-success">250+</h3>
+                <p class="lead">Wildlife Species</p>
+            </div>
+            <div class="col-md-3">
+                <h3 class="display-4 fw-bold text-success">600+</h3>
+                <p class="lead">Historical Sites</p>
+            </div>
+            <div class="col-md-3">
+                <h3 class="display-4 fw-bold text-success">50+</h3>
+                <p class="lead">Local Dishes</p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+{% block styles %}
+<style>
+.hero-section {
+    position: relative;
+    overflow: hidden;
+}
+
+.gallery-item {
+    transition: transform 0.3s ease;
+    overflow: hidden;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.gallery-item img {
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+.card {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+.rounded-pill {
+    border-radius: 50rem !important;
+}
+</style>
+{% endblock %}

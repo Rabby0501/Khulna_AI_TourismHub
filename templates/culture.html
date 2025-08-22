@@ -1,0 +1,290 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="container">
+    <!-- Hero Section -->
+    <div class="text-center mb-5 py-4" style="
+        background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                    url('{% static 'images/culture_hero.jpg' %}');
+        background-size: cover;
+        background-position: center;
+        border-radius: 10px;
+        color: white;
+    ">
+        <h1 class="display-4 fw-bold">Khulna Culture & Heritage</h1>
+        <p class="lead">Celebrating centuries of tradition in Southwest Bangladesh</p>
+    </div>
+    
+    <div class="row mt-4 g-4">
+        <!-- Festivals & Events -->
+        <div class="col-lg-6">
+            <div class="card shadow-sm h-100">
+                <img src="{% static 'images/rush_mela.jpg' %}" 
+                     class="card-img-top" 
+                     alt="Rush Mela"
+                     style="height: 300px; object-fit: cover;">
+                <div class="card-body">
+                    <h2 class="text-success"><i class="bi bi-calendar-event me-2"></i> Festivals & Events</h2>
+                    <p class="lead">Khulna celebrates unique cultural events throughout the year:</p>
+                    
+                    <div class="festival-card mb-4">
+                        <h4 class="text-success">Rush Mela (January)</h4>
+                        <p>Traditional fair at the Khan Jahan Ali shrine featuring:</p>
+                        <div class="d-flex flex-wrap gap-2 mb-2">
+                            <span class="badge bg-success">Handicrafts</span>
+                            <span class="badge bg-success">Folk Music</span>
+                            <span class="badge bg-success">Local Food</span>
+                        </div>
+                        <p class="small">Held annually at the historic shrine since the 15th century</p>
+                    </div>
+                    
+                    <div class="festival-card mb-4">
+                        <h4 class="text-success">Pohela Boishakh (April)</h4>
+                        <p>Bengali New Year celebrated with:</p>
+                        <div class="d-flex flex-wrap gap-2 mb-2">
+                            <span class="badge bg-success">Colorful Processions</span>
+                            <span class="badge bg-success">Cultural Programs</span>
+                            <span class="badge bg-success">Traditional Music</span>
+                        </div>
+                        <p class="small">Join the Mangal Shobhajatra parade in Khulna city center</p>
+                    </div>
+                    
+                    <div class="festival-card">
+                        <h4 class="text-success">Nouka Baich (November)</h4>
+                        <p>Traditional boat racing festival on the Rupsha River featuring:</p>
+                        <div class="d-flex flex-wrap gap-2 mb-2">
+                            <span class="badge bg-success">Longboat Races</span>
+                            <span class="badge bg-success">Folk Performances</span>
+                            <span class="badge bg-success">River Festivities</span>
+                        </div>
+                        <p class="small">Teams from across Bangladesh compete in this exciting event</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Local Cuisine -->
+        <div class="col-lg-6">
+            <div class="card shadow-sm h-100">
+                <div class="card-header bg-success text-white">
+                    <h2 class="mb-0"><i class="bi bi-egg-fried me-2"></i> Local Cuisine</h2>
+                </div>
+                <div class="card-body">
+                    <div class="row g-3">
+                        <!-- Koi Machher Jhal -->
+                        <div class="col-md-6">
+                            <div class="cuisine-card p-3 border rounded h-100">
+                                <div class="text-center mb-3">
+                                    <img src="{% static 'images/koi_machher_jhal.jpg' %}" 
+                                         class="img-fluid rounded mb-2" 
+                                         alt="Koi Machher Jhal"
+                                         style="height: 150px; width: 100%; object-fit: cover;">
+                                </div>
+                                <h4 class="text-success">Koi Machher Jhal</h4>
+                                <p>Spicy climbing perch fish curry cooked with local chui jhal chili</p>
+                                <div class="mt-2">
+                                    <span class="badge bg-warning text-dark">Spicy</span>
+                                    <span class="badge bg-success">Must Try</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Bhapa Pitha -->
+                        <div class="col-md-6">
+                            <div class="cuisine-card p-3 border rounded h-100">
+                                <div class="text-center mb-3">
+                                    <img src="{% static 'images/bhapa_pitha.jpg' %}" 
+                                         class="img-fluid rounded mb-2" 
+                                         alt="Bhapa Pitha"
+                                         style="height: 150px; width: 100%; object-fit: cover;">
+                                </div>
+                                <h4 class="text-success">Bhapa Pitha</h4>
+                                <p>Steamed rice cakes with coconut or date jaggery filling</p>
+                                <div class="mt-2">
+                                    <span class="badge bg-info">Sweet</span>
+                                    <span class="badge bg-success">Festive Food</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Sundarbans Honey -->
+                        <div class="col-md-6">
+                            <div class="cuisine-card p-3 border rounded h-100">
+                                <div class="text-center mb-3">
+                                    <img src="{% static 'images/sundarbans_honey.jpg' %}" 
+                                         class="img-fluid rounded mb-2" 
+                                         alt="Sundarbans Honey"
+                                         style="height: 150px; width: 100%; object-fit: cover;">
+                                </div>
+                                <h4 class="text-success">Sundarbans Honey</h4>
+                                <p>Wild honey collected from mangrove forests with unique flavor</p>
+                                <div class="mt-2">
+                                    <span class="badge bg-warning text-dark">Organic</span>
+                                    <span class="badge bg-success">Forest Product</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Chui Jhal -->
+                        <div class="col-md-6">
+                            <div class="cuisine-card p-3 border rounded h-100">
+                                <div class="text-center mb-3">
+                                    <img src="{% static 'images/chui_jhal.jpg' %}" 
+                                         class="img-fluid rounded mb-2" 
+                                         alt="Chui Jhal"
+                                         style="height: 150px; width: 100%; object-fit: cover;">
+                                </div>
+                                <h4 class="text-success">Chui Jhal</h4>
+                                <p>Indigenous chili variety grown only in Khulna region</p>
+                                <div class="mt-2">
+                                    <span class="badge bg-danger">Hot</span>
+                                    <span class="badge bg-success">Local Specialty</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <h5 class="text-success">Where to Try Authentic Khulna Cuisine</h5>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item">Bagerhat Heritage Restaurant (Historic Bagerhat)</li>
+                            <li class="list-group-item">Rupsha River Food Stalls (Khulna City)</li>
+                            <li class="list-group-item">Sundarbans Eco Resort (Mongla)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Traditional Crafts -->
+    <div class="card shadow-sm mt-4">
+        <div class="card-header bg-success text-white">
+            <h2 class="mb-0"><i class="bi bi-brush me-2"></i> Traditional Crafts</h2>
+        </div>
+        <div class="card-body">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="craft-card text-center p-4 h-100">
+                        <img src="{% static 'images/shital_pati.jpg' %}" 
+                             class="img-fluid rounded mb-3" 
+                             alt="Shital Pati"
+                             style="height: 200px; object-fit: cover;">
+                        <h4 class="text-success">Shital Pati</h4>
+                        <p>Cool mats woven from murta plants</p>
+                        <div class="mt-3">
+                            <span class="badge bg-success">Bagerhat Speciality</span>
+                            <span class="badge bg-success">Natural Material</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="craft-card text-center p-4 h-100">
+                        <img src="{% static 'images/nakshi_kantha.jpg' %}" 
+                             class="img-fluid rounded mb-3" 
+                             alt="Nakshi Kantha"
+                             style="height: 200px; object-fit: cover;">
+                        <h4 class="text-success">Nakshi Kantha</h4>
+                        <p>Embroidered quilt-making tradition</p>
+                        <div class="mt-3">
+                            <span class="badge bg-success">Intricate Embroidery</span>
+                            <span class="badge bg-success">Storytelling Art</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="craft-card text-center p-4 h-100">
+                        <img src="{% static 'images/terracotta.jpg' %}" 
+                             class="img-fluid rounded mb-3" 
+                             alt="Terracotta Pottery"
+                             style="height: 200px; object-fit: cover;">
+                        <h4 class="text-success">Terracotta Pottery</h4>
+                        <p>Ancient pottery techniques from Bagerhat</p>
+                        <div class="mt-3">
+                            <span class="badge bg-success">UNESCO Heritage</span>
+                            <span class="badge bg-success">15th Century</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-5">
+                <h4 class="text-success">Where to Experience Traditional Crafts</h4>
+                <div class="row">
+                    <div class="col-md-6">
+                        <ul class="list-group">
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Khan Jahan Ali Craft Village
+                                <span class="badge bg-success rounded-pill">Bagerhat</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Khulna Handicraft Emporium
+                                <span class="badge bg-success rounded-pill">Khulna City</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-md-6">
+                        <ul class="list-group">
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Sundarbans Craft Collective
+                                <span class="badge bg-success rounded-pill">Mongla</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Rupsha River Artisans Market
+                                <span class="badge bg-success rounded-pill">Khulna</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Cultural Heritage Section -->
+    <div class="card shadow-sm mt-4">
+        <div class="card-header bg-success text-white">
+            <h2 class="mb-0"><i class="bi bi-building me-2"></i> Cultural Heritage Sites</h2>
+        </div>
+        <div class="card-body">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="heritage-card text-center p-3">
+                        <img src="{% static 'images/sixty_dome.jpg' %}" 
+                             class="img-fluid rounded mb-3" 
+                             alt="Sixty Dome Mosque"
+                             style="height: 150px; object-fit: cover;">
+                        <h5 class="text-success">Sixty Dome Mosque</h5>
+                        <p>15th century UNESCO World Heritage Site</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="heritage-card text-center p-3">
+                        <img src="{% static 'images/khan_jahan_tomb.jpg' %}" 
+                             class="img-fluid rounded mb-3" 
+                             alt="Khan Jahan Ali Tomb"
+                             style="height: 150px; object-fit: cover;">
+                        <h5 class="text-success">Khan Jahan Ali Tomb</h5>
+                        <p>Historic shrine complex in Bagerhat</p>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="heritage-card text-center p-3">
+                        <img src="{% static 'images/rupsha_bridge.jpg' %}" 
+                             class="img-fluid rounded mb-3" 
+                             alt="Rupsha Bridge"
+                             style="height: 150px; object-fit: cover;">
+                        <h5 class="text-success">Rupsha Bridge</h5>
+                        <p>Iconic modern structure over Rupsha River</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

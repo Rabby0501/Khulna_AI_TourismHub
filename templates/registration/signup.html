@@ -1,0 +1,242 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+            <!-- Header Section -->
+            <div class="text-center mb-5">
+                <!--
+                <img src="{% static 'images/khulna_logo.png' %}" alt="Khulna Tourism Logo" class="mb-3" style="height: 80px;">
+                -->
+                <h1 class="display-5 fw-bold text-success">Join Khulna Tourism Hub</h1>
+                <p class="lead text-muted">Create your account to unlock personalized travel experiences</p>
+            </div>
+            
+            <!-- Signup Card -->
+            <div class="card border-success shadow-lg rounded-3 overflow-hidden">
+                <div class="card-header bg-success text-white py-3">
+                    <h2 class="h5 mb-0 text-center">Create Your Account</h2>
+                </div>
+                <div class="card-body p-4 p-md-5">
+                    <form method="POST">
+                        {% csrf_token %}
+                        
+                        <!-- Username Field -->
+                        <div class="mb-4">
+                            <label for="username" class="form-label fw-medium text-success">Username</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light border-end-0">
+                                    <i class="fas fa-user text-success"></i>
+                                </span>
+                                <input type="text" class="form-control form-control-lg border-start-0" 
+                                       id="username" name="username" placeholder="Choose a username" required>
+                            </div>
+                        </div>
+                        
+                        <!-- Email Field -->
+                        <div class="mb-4">
+                            <label for="email" class="form-label fw-medium text-success">Email Address</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light border-end-0">
+                                    <i class="fas fa-envelope text-success"></i>
+                                </span>
+                                <input type="email" class="form-control form-control-lg border-start-0" 
+                                       id="email" name="email" placeholder="your.email@example.com" required>
+                            </div>
+                        </div>
+                        
+                        <!-- Password Field -->
+                        <div class="mb-4">
+                            <label for="password1" class="form-label fw-medium text-success">Password</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light border-end-0">
+                                    <i class="fas fa-lock text-success"></i>
+                                </span>
+                                <input type="password" class="form-control form-control-lg border-start-0" 
+                                       id="password1" name="password1" placeholder="Create a password" required>
+                            </div>
+                            <div class="form-text small text-muted">
+                                Use 8+ characters with a mix of letters, numbers & symbols
+                            </div>
+                        </div>
+                        
+                        <!-- Confirm Password Field -->
+                        <div class="mb-4">
+                            <label for="password2" class="form-label fw-medium text-success">Confirm Password</label>
+                            <div class="input-group">
+                                <span class="input-group-text bg-light border-end-0">
+                                    <i class="fas fa-lock text-success"></i>
+                                </span>
+                                <input type="password" class="form-control form-control-lg border-start-0" 
+                                       id="password2" name="password2" placeholder="Re-enter your password" required>
+                            </div>
+                        </div>
+                        
+                        <!-- Terms Agreement -->
+                        <div class="mb-4 form-check">
+                            <input type="checkbox" class="form-check-input" id="terms" required>
+                            <label class="form-check-label text-muted small" for="terms">
+                                I agree to the <a href="#" class="text-success text-decoration-none">Terms of Service</a> and 
+                                <a href="#" class="text-success text-decoration-none">Privacy Policy</a>
+                            </label>
+                        </div>
+                        
+                        <!-- Signup Button -->
+                        <div class="d-grid mt-4">
+                            <button type="submit" class="btn btn-success btn-lg py-3 fw-bold rounded-pill">
+                                <i class="fas fa-user-plus me-2"></i> Create Account
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <!-- Divider -->
+                    <div class="position-relative my-4">
+                        <hr>
+                        <div class="position-absolute top-50 start-50 translate-middle bg-white px-3 small text-muted">
+                            or sign up with
+                        </div>
+                    </div>
+                    
+                    <!-- Social
+                    <div class="d-flex justify-content-center gap-3 mb-4">
+                        <a href="#" class="btn btn-light border rounded-circle p-0 d-flex align-items-center justify-content-center" 
+                           style="width: 50px; height: 50px;">
+                            <i class="fab fa-google text-danger fs-5"></i>
+                        </a>
+                        <a href="#" class="btn btn-light border rounded-circle p-0 d-flex align-items-center justify-content-center" 
+                           style="width: 50px; height: 50px;">
+                            <i class="fab fa-facebook-f text-primary fs-5"></i>
+                        </a>
+                        <a href="#" class="btn btn-light border rounded-circle p-0 d-flex align-items-center justify-content-center" 
+                           style="width: 50px; height: 50px;">
+                            <i class="fab fa-twitter text-info fs-5"></i>
+                        </a>
+                    </div>
+                    Social Signup -->
+                </div>
+                
+                <!-- Card Footer -->
+                <div class="card-footer bg-light py-3 text-center">
+                    <p class="mb-0">
+                        Already have an account? 
+                        <a href="{% url 'login' %}" class="text-success fw-bold text-decoration-none">
+                            Log in now
+                        </a>
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Benefits Section -->
+            <div class="row mt-5 g-3">
+                <div class="col-md-4">
+                    <div class="d-flex">
+                        <div class="text-success me-3">
+                            <i class="fas fa-map-marked-alt fs-3"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-1">Save Itineraries</h6>
+                            <p class="small text-muted mb-0">Create and access your travel plans</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="d-flex">
+                        <div class="text-success me-3">
+                            <i class="fas fa-bookmark fs-3"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-1">Bookmark Content</h6>
+                            <p class="small text-muted mb-0">Save favorite places and activities</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="d-flex">
+                        <div class="text-success me-3">
+                            <i class="fas fa-percent fs-3"></i>
+                        </div>
+                        <div>
+                            <h6 class="mb-1">Exclusive Deals</h6>
+                            <p class="small text-muted mb-0">Get discounts on tours and hotels</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    body {
+        background: linear-gradient(to bottom, #f0f9f5, #e6f4ea);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        min-height: 100vh;
+    }
+    
+    .card {
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 10px 20px rgba(25, 135, 84, 0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 30px rgba(25, 135, 84, 0.15);
+    }
+    
+    .form-control, .form-control:focus {
+        border-color: #dee2e6;
+        box-shadow: none;
+    }
+    
+    .form-control:focus {
+        border-color: #198754;
+    }
+    
+    .input-group-text {
+        background-color: #f8f9fa;
+        border-color: #dee2e6;
+        transition: all 0.3s ease;
+    }
+    
+    .form-control:focus + .input-group-text {
+        background-color: #198754;
+        color: white;
+        border-color: #198754;
+    }
+    
+    .btn-success {
+        background: linear-gradient(to right, #198754, #20c997);
+        border: none;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .btn-success:hover {
+        background: linear-gradient(to right, #157347, #198754);
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(25, 135, 84, 0.3);
+    }
+    
+    .btn-success:active {
+        transform: translateY(1px);
+    }
+    
+    .social-btn {
+        transition: all 0.3s ease;
+    }
+    
+    .social-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+    
+    .rounded-3 {
+        border-radius: 1rem !important;
+    }
+</style>
+{% endblock %}

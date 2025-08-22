@@ -1,0 +1,246 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="container">
+    <!-- Hero Section -->
+    <div class="hero-section text-center py-5 mb-4" style="
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+                    url('{% static 'images/education_hero.jpg' %}');
+        background-size: cover;
+        background-position: center;
+        border-radius: 10px;
+        color: white;
+    ">
+        <h1 class="display-4 fw-bold">Education in Khulna</h1>
+        <p class="lead">Center of Academic Excellence in Southwest Bangladesh</p>
+    </div>
+    
+    <div class="row mt-4">
+        <div class="col-md-8">
+            <!-- University Cards -->
+            <div class="row">
+                <!-- Khulna University -->
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <img src="{% static 'images/khulna_university.jpg' %}" 
+                             class="card-img-top" 
+                             alt="Khulna University"
+                             style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <h3>Khulna University</h3>
+                            <p>Established in 1987, Khulna University is a premier institution offering programs in:</p>
+                            <ul>
+                                <li>Engineering & Technology</li>
+                                <li>Life Science</li>
+                                <li>Social Science</li>
+                                <li>Business Administration</li>
+                                <li>Arts and Humanities</li>
+                            </ul>
+                            <p class="mb-0">The university is known for its beautiful campus and research facilities.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- KUET -->
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100">
+                        <img src="{% static 'images/kuet.jpg' %}" 
+                             class="card-img-top" 
+                             alt="KUET Campus"
+                             style="height: 200px; object-fit: cover;">
+                        <div class="card-body">
+                            <h3>Khulna University of Engineering & Technology (KUET)</h3>
+                            <p>One of Bangladesh's leading engineering universities, known for:</p>
+                            <ul>
+                                <li>Top-ranked engineering programs</li>
+                                <li>Advanced research facilities</li>
+                                <li>Strong industry partnerships</li>
+                                <li>International collaborations</li>
+                            </ul>
+                            <p class="mb-0">Renowned for Civil, Electrical, Mechanical, and Computer Engineering.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Education Statistics -->
+            <div class="card mb-4 mt-4">
+                <div class="card-header bg-success text-white">
+                    <h4 class="mb-0">Education Statistics in Khulna</h4>
+                </div>
+                <div class="card-body">
+                    <div class="row text-center">
+                        <div class="col-md-3">
+                            <h2 class="text-success">15+</h2>
+                            <p>Universities & Colleges</p>
+                        </div>
+                        <div class="col-md-3">
+                            <h2 class="text-success">50+</h2>
+                            <p>Technical Institutes</p>
+                        </div>
+                        <div class="col-md-3">
+                            <h2 class="text-success">200+</h2>
+                            <p>High Schools</p>
+                        </div>
+                        <div class="col-md-3">
+                            <h2 class="text-success">95%</h2>
+                            <p>Literacy Rate</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <!-- Notable Institutions -->
+            <div class="card mb-4">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0">Notable Educational Institutions</h5>
+                </div>
+                <div class="card-body p-0">
+                    <div class="list-group list-group-flush">
+                        <a href="#" class="list-group-item list-group-item-action">
+                            <div class="d-flex align-items-center">
+                                <!--
+                                <img src="{% static 'images/medical_college.jpg' %}" 
+                                     class="rounded me-3" 
+                                     width="60" 
+                                     height="60" 
+                                     alt="Medical College"
+                                     style="object-fit: cover;">
+                                -->
+                                <div>
+                                    <h6 class="mb-0">Khulna Medical College</h6>
+                                    <small>Premier medical education institution</small>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action">
+                            <div class="d-flex align-items-center">
+                                <!--
+                                <img src="{% static 'images/womens_college.jpg' %}" 
+                                     class="rounded me-3" 
+                                     width="60" 
+                                     height="60" 
+                                     alt="Women's College"
+                                     style="object-fit: cover;">
+                                -->
+                                <div>
+                                    <h6 class="mb-0">Khulna Government Women's College</h6>
+                                    <small>Leading institution for women's education</small>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action">
+                            <div class="d-flex align-items-center">
+                                <!--
+                                <img src="{% static 'images/public_college.jpg' %}" 
+                                     class="rounded me-3" 
+                                     width="60" 
+                                     height="60" 
+                                     alt="Public College"
+                                     style="object-fit: cover;">
+                                <div>
+                                -->
+                                    <h6 class="mb-0">Khulna Public College</h6>
+                                    <small>Established in 1954, HSC excellence</small>
+                                </div>
+                            </div>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action">
+                            <div class="d-flex align-items-center">
+                                
+                                <img src="{% static 'images/naval_academy.jpg' %}" 
+                                     class="rounded me-3" 
+                                     width="60" 
+                                     height="60" 
+                                     alt="Naval Academy"
+                                     style="object-fit: cover;">
+                                
+                                <div>
+                                    <h6 class="mb-0">Bangladesh Naval Academy</h6>
+                                    <small>Premier naval officer training institute</small>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Technical Education -->
+            <div class="card">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0">Technical Education</h5>
+                </div>
+                <div class="card-body">
+                    <p>Khulna offers excellent technical education through:</p>
+                    <ul>
+                        <li>Khulna Polytechnic Institute</li>
+                        <li>Government Technical School & College</li>
+                        <li>Marine Fisheries Academy</li>
+                        <li>Textile Engineering College</li>
+                    </ul>
+                    <img src="{% static 'images/polytechnic.jpg' %}" 
+                         class="img-fluid rounded mt-2" 
+                         alt="Polytechnic Institute">
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Research & Innovation Section -->
+    <div class="card mt-5">
+        <div class="card-header bg-success text-white">
+            <h3>Research & Innovation</h3>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-6">
+                    <h4>Sundarbans Research Center</h4>
+                    <p>Located at Khulna University, this center conducts vital research on:</p>
+                    <ul>
+                        <li>Mangrove ecosystem conservation</li>
+                        <li>Climate change adaptation</li>
+                        <li>Wildlife protection strategies</li>
+                        <li>Sustainable resource management</li>
+                    </ul>
+                </div>
+                <div class="col-md-6">
+                    <h4>KUET Innovation Hub</h4>
+                    <p>Center for technological innovation and entrepreneurship:</p>
+                    <ul>
+                        <li>Robotics and AI research</li>
+                        <li>Renewable energy projects</li>
+                        <li>Smart agriculture solutions</li>
+                        <li>Industry 4.0 initiatives</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center mt-3">
+                <img src="{% static 'images/research_center.jpg' %}" 
+                     class="img-fluid rounded" 
+                     alt="Research Center"
+                     style="max-height: 300px;">
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .hero-section {
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+    .card {
+        box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        transition: transform 0.3s ease;
+    }
+    .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+    .list-group-item:hover {
+        background-color: #f8f9fa;
+    }
+</style>
+{% endblock %}

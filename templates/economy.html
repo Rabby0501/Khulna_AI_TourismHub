@@ -1,0 +1,78 @@
+<!-- templates/economy.html -->
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<div class="container">
+    <h1>Khulna's Economy & Industries</h1>
+    
+    <div class="row mt-4">
+        <div class="col-md-6">
+            <div class="card mb-4">
+                <img src="{% static 'images/jute_industry.jpg' %}" 
+                     class="card-img-top" 
+                     alt="Jute Industry">
+                <div class="card-body">
+                    <h3>Jute Production</h3>
+                    <p>Khulna is known as the "Jute Capital of Bangladesh" with numerous jute mills processing the golden fiber. The region produces high-quality jute products exported worldwide.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6">
+            <div class="card mb-4">
+                <img src="{% static 'images/shrimp_farming.jpg' %}" 
+                     class="card-img-top" 
+                     alt="Shrimp Farming">
+                <div class="card-body">
+                    <h3>Shrimp Farming</h3>
+                    <p>The coastal areas of Khulna are ideal for shrimp cultivation. Khulna's "Bagda" shrimp is famous internationally and contributes significantly to Bangladesh's export economy.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+<div class="row">
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <!-- Shipbuilding Image -->
+            <img src="{% static 'images/shipyard.jpg' %}" 
+                 class="card-img-top" 
+                 alt="Khulna Shipyard"
+                 style="height: 200px; object-fit: cover;">
+            <div class="card-body">
+                <h4>Shipbuilding</h4>
+                <p>Khulna Shipyard is one of Bangladesh's oldest and largest shipbuilding facilities, constructing vessels for both domestic and international markets.</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <!-- Newsprint Production Image -->
+            <img src="{% static 'images/newsprint_mill.jpg' %}" 
+                 class="card-img-top" 
+                 alt="Newsprint Production"
+                 style="height: 200px; object-fit: cover;">
+            <div class="card-body">
+                <h4>Newsprint Production</h4>
+                <p>Khulna Newsprint Mills produces high-quality newsprint paper using locally sourced raw materials, supplying newspapers throughout Bangladesh.</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <!-- Agriculture Image -->
+            <img src="{% static 'images/khulna_agriculture.jpg' %}" 
+                 class="card-img-top" 
+                 alt="Agriculture in Khulna"
+                 style="height: 200px; object-fit: cover;">
+            <div class="card-body">
+                <h4>Agriculture</h4>
+                <p>The fertile land around Khulna produces rice, betel leaf, date palm jaggery, and seasonal fruits like mangoes and jackfruit.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
